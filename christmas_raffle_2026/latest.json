@@ -1,9 +1,9 @@
 {
-  "revision": 1,
+  "revision": 2,
   "tickets": [
     {
       "number": 1,
-      "participant": ""
+      "participant": "Ocupado"
     },
     {
       "number": 2,
@@ -162,5 +162,5 @@
       "participant": ""
     }
   ],
-  "updatedAt": "2026-12-06T04:08:26.3758205+00:00"
+  "updatedAt": "2026-12-06T04:08:36.642414+00:00"
 }
