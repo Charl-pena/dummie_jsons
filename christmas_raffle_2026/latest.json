@@ -1,5 +1,5 @@
 {
-  "revision": 27,
+  "revision": 28,
   "tickets": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     },
     {
       "number": 5,
-      "participant": ""
+      "participant": "Daniel Sigfrid"
     },
     {
       "number": 6,
@@ -147,7 +147,7 @@
     },
     {
       "number": 37,
-      "participant": ""
+      "participant": "Daniel Sigfrid"
     },
     {
       "number": 38,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-08T05:16:05.2629303+00:00"
+  "updatedAt": "2026-12-08T05:45:32.0964868+00:00"
 }
