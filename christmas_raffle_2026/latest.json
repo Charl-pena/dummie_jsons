@@ -1,5 +1,5 @@
 {
-  "revision": 25,
+  "revision": 26,
   "tickets": [
     {
       "number": 1,
@@ -55,7 +55,7 @@
     },
     {
       "number": 14,
-      "participant": ""
+      "participant": "Karen Rivera"
     },
     {
       "number": 15,
@@ -131,7 +131,7 @@
     },
     {
       "number": 33,
-      "participant": ""
+      "participant": "Ver\u00F3nica del Carmen"
     },
     {
       "number": 34,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-08T01:04:51.1546213+00:00"
+  "updatedAt": "2026-12-08T01:20:49.1751298+00:00"
 }
