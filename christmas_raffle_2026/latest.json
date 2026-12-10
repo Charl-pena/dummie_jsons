@@ -1,5 +1,5 @@
 {
-  "revision": 41,
+  "revision": 42,
   "tickets": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
     },
     {
       "number": 5,
-      "participant": "Daniel Sigfrid"
+      "participant": "Daniel Sigfrid \u2713"
     },
     {
       "number": 6,
@@ -47,7 +47,7 @@
     },
     {
       "number": 12,
-      "participant": "Jos\u00E9 Zumaya"
+      "participant": "Jos\u00E9 Zumaya \u2713"
     },
     {
       "number": 13,
@@ -111,7 +111,7 @@
     },
     {
       "number": 28,
-      "participant": "Rosalva"
+      "participant": "Rosalva \u2713"
     },
     {
       "number": 29,
@@ -147,7 +147,7 @@
     },
     {
       "number": 37,
-      "participant": "Daniel Sigfrid"
+      "participant": "Daniel Sigfrid \u2713"
     },
     {
       "number": 38,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-10T02:48:58.623775+00:00"
+  "updatedAt": "2026-12-10T21:02:56.9891335+00:00"
 }
