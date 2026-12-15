@@ -1,5 +1,5 @@
 {
-  "revision": 47,
+  "revision": 48,
   "tickets": [
     {
       "number": 1,
@@ -15,7 +15,7 @@
     },
     {
       "number": 4,
-      "participant": ""
+      "participant": "Beto Lio"
     },
     {
       "number": 5,
@@ -119,7 +119,7 @@
     },
     {
       "number": 30,
-      "participant": ""
+      "participant": "Beto Lio"
     },
     {
       "number": 31,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-14T17:08:58.1135758+00:00"
+  "updatedAt": "2026-12-15T16:15:20.9458506+00:00"
 }
