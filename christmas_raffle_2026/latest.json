@@ -1,5 +1,5 @@
 {
-  "revision": 49,
+  "revision": 50,
   "tickets": [
     {
       "number": 1,
@@ -35,7 +35,7 @@
     },
     {
       "number": 9,
-      "participant": ""
+      "participant": "Flores"
     },
     {
       "number": 10,
@@ -87,7 +87,7 @@
     },
     {
       "number": 22,
-      "participant": "Hilda"
+      "participant": "Hilda \u2713"
     },
     {
       "number": 23,
@@ -115,7 +115,7 @@
     },
     {
       "number": 29,
-      "participant": "Luz"
+      "participant": "Luz \u2713"
     },
     {
       "number": 30,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-16T02:09:39.5897386+00:00"
+  "updatedAt": "2026-12-18T01:25:46.7550288+00:00"
 }
