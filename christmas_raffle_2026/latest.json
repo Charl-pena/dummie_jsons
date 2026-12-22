@@ -1,5 +1,5 @@
 {
-  "revision": 55,
+  "revision": 56,
   "tickets": [
     {
       "number": 1,
@@ -11,7 +11,7 @@
     },
     {
       "number": 3,
-      "participant": "Ian"
+      "participant": "Ian \u2713"
     },
     {
       "number": 4,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-22T18:20:20.3467223+00:00"
+  "updatedAt": "2026-12-22T21:52:26.2305013+00:00"
 }
