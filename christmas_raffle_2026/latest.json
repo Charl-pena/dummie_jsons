@@ -1,5 +1,5 @@
 {
-  "revision": 58,
+  "revision": 59,
   "tickets": [
     {
       "number": 1,
@@ -27,7 +27,7 @@
     },
     {
       "number": 7,
-      "participant": "Merary"
+      "participant": "Merary \u2713"
     },
     {
       "number": 8,
@@ -83,7 +83,7 @@
     },
     {
       "number": 21,
-      "participant": "Brenda Aros"
+      "participant": "Brenda Aros \u2713"
     },
     {
       "number": 22,
@@ -99,7 +99,7 @@
     },
     {
       "number": 25,
-      "participant": "Agust\u00EDn Blanco"
+      "participant": "Agust\u00EDn Blanco \u2713"
     },
     {
       "number": 26,
@@ -123,11 +123,11 @@
     },
     {
       "number": 31,
-      "participant": "Kiki"
+      "participant": "Kiki \u2713"
     },
     {
       "number": 32,
-      "participant": "Lizbeth"
+      "participant": "Lizbeth \u2713"
     },
     {
       "number": 33,
@@ -143,7 +143,7 @@
     },
     {
       "number": 36,
-      "participant": "Loretto"
+      "participant": "Loretto \u2713"
     },
     {
       "number": 37,
@@ -162,5 +162,5 @@
       "participant": "Cesar A \u2713"
     }
   ],
-  "updatedAt": "2026-12-25T20:01:12.8866645+00:00"
+  "updatedAt": "2026-12-26T20:34:44.6871919+00:00"
 }
